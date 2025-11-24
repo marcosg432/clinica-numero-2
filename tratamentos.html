@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tratamentos - Clínica Odontológica</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Menu de Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-tooth"></i>
+                <span>Clínica Odontológica</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="tratamentos.html" class="active">Tratamentos</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cabeçalho da Página -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nossos Tratamentos</h1>
+            <p>Oferecemos uma gama completa de tratamentos odontológicos com tecnologia de ponta</p>
+        </div>
+    </section>
+
+    <!-- Grid de Tratamentos -->
+    <section class="treatments-page">
+        <div class="container">
+            <div class="treatments-grid-page">
+                <!-- Implante Dentário -->
+                <div class="treatment-card-page" data-treatment="implante">
+                    <img src="imagens/tratamento-implante.jpg" alt="Implante Dentário">
+                    <h3>Implante Dentário</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Clareamento Dental -->
+                <div class="treatment-card-page" data-treatment="clareamento">
+                    <img src="imagens/tratamento-clareamento.jpg" alt="Clareamento Dental">
+                    <h3>Clareamento Dental</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Ortodontia -->
+                <div class="treatment-card-page" data-treatment="ortodontia">
+                    <img src="imagens/tratamento-ortodontia.jpg" alt="Ortodontia">
+                    <h3>Ortodontia</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Próteses Dentárias -->
+                <div class="treatment-card-page" data-treatment="proteses">
+                    <img src="imagens/tratamento-proteses.jpg" alt="Próteses Dentárias">
+                    <h3>Próteses Dentárias</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Endodontia -->
+                <div class="treatment-card-page" data-treatment="endodontia">
+                    <img src="imagens/tratamento-endodontia.jpg" alt="Endodontia">
+                    <h3>Endodontia</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Periodontia -->
+                <div class="treatment-card-page" data-treatment="periodontia">
+                    <img src="imagens/tratamento-periodontia.jpg" alt="Periodontia">
+                    <h3>Periodontia</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Estética Dental -->
+                <div class="treatment-card-page" data-treatment="estetica">
+                    <img src="imagens/tratamento-estetica.jpg" alt="Estética Dental">
+                    <h3>Estética Dental</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+
+                <!-- Cirurgia Oral -->
+                <div class="treatment-card-page" data-treatment="cirurgia">
+                    <img src="imagens/tratamento-cirurgia.jpg" alt="Cirurgia Oral">
+                    <h3>Cirurgia Oral</h3>
+                    <button class="btn-details">Ver detalhes</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Detalhes -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Conteúdo será inserido via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-tooth"></i> Clínica Odontológica</h3>
+                    <p>Seu sorriso em boas mãos. Cuidamos da sua saúde bucal com excelência e tecnologia de ponta.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 1234 - Centro<br>São Paulo - SP, 01234-567</p>
+                    <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                    <p><i class="fab fa-whatsapp"></i> (11) 98765-4321</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Clínica Odontológica. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+

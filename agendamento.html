@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento - Clínica Odontológica</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Menu de Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-tooth"></i>
+                <span>Clínica Odontológica</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="tratamentos.html">Tratamentos</a></li>
+                <li><a href="index.html#sobre">Sobre</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cabeçalho da Página -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Agende sua Consulta</h1>
+            <p>Preencha o formulário abaixo e nossa equipe entrará em contato em breve</p>
+        </div>
+    </section>
+
+    <!-- Formulário de Agendamento -->
+    <section class="appointment-form-section">
+        <div class="container">
+            <div class="form-container">
+                <form id="appointmentForm" class="appointment-form">
+                    <h2>Dados Pessoais</h2>
+                    
+                    <div class="form-group">
+                        <label for="nome">Nome Completo *</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Digite seu nome completo">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cpf">CPF *</label>
+                            <input type="text" id="cpf" name="cpf" required placeholder="000.000.000-00" maxlength="14">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dataNascimento">Data de Nascimento *</label>
+                            <input type="date" id="dataNascimento" name="dataNascimento" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">E-mail *</label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefone">Telefone/WhatsApp *</label>
+                            <input type="tel" id="telefone" name="telefone" required placeholder="(00) 00000-0000" maxlength="15">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endereco">Endereço Completo</label>
+                        <input type="text" id="endereco" name="endereco" placeholder="Rua, número, bairro, cidade - UF">
+                    </div>
+
+                    <h2>Informações da Consulta</h2>
+
+                    <div class="form-group">
+                        <label for="tratamento">Tipo de Tratamento Desejado *</label>
+                        <select id="tratamento" name="tratamento" required>
+                            <option value="">Selecione o tratamento</option>
+                            <option value="consulta-geral">Consulta Geral / Avaliação</option>
+                            <option value="implante">Implante Dentário</option>
+                            <option value="clareamento">Clareamento Dental</option>
+                            <option value="ortodontia">Ortodontia</option>
+                            <option value="proteses">Próteses Dentárias</option>
+                            <option value="endodontia">Endodontia (Canal)</option>
+                            <option value="periodontia">Periodontia</option>
+                            <option value="estetica">Estética Dental</option>
+                            <option value="cirurgia">Cirurgia Oral</option>
+                            <option value="limpeza">Limpeza / Profilaxia</option>
+                            <option value="emergencia">Emergência</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="outroTratamentoGroup" style="display: none;">
+                        <label for="outroTratamento">Especifique o tratamento</label>
+                        <input type="text" id="outroTratamento" name="outroTratamento" placeholder="Descreva o tratamento desejado">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="preferenciaData">Data Preferencial</label>
+                            <input type="date" id="preferenciaData" name="preferenciaData" min="">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="preferenciaHorario">Horário Preferencial</label>
+                            <select id="preferenciaHorario" name="preferenciaHorario">
+                                <option value="">Qualquer horário</option>
+                                <option value="manha">Manhã (8h - 12h)</option>
+                                <option value="tarde">Tarde (13h - 18h)</option>
+                                <option value="noite">Noite (18h - 20h)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="observacoes">Observações ou Motivo da Consulta</label>
+                        <textarea id="observacoes" name="observacoes" rows="4" placeholder="Descreva seu caso, sintomas ou dúvidas..."></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-calendar-check"></i> Solicitar Agendamento
+                        </button>
+                        <a href="index.html" class="btn-outline">Cancelar</a>
+                    </div>
+                </form>
+
+                <div class="form-info">
+                    <div class="contact-info-box">
+                        <h4>Precisa de ajuda?</h4>
+                        <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                        <p><i class="fab fa-whatsapp"></i> (11) 98765-4321</p>
+                        <p><i class="fas fa-envelope"></i> contato@clinicaodontologica.com.br</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-tooth"></i> Clínica Odontológica</h3>
+                    <p>Seu sorriso em boas mãos. Cuidamos da sua saúde bucal com excelência e tecnologia de ponta.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Principal, 1234 - Centro<br>São Paulo - SP, 01234-567</p>
+                    <p><i class="fas fa-phone"></i> (11) 3456-7890</p>
+                    <p><i class="fab fa-whatsapp"></i> (11) 98765-4321</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Redes Sociais</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Clínica Odontológica. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/agendamento.js"></script>
+</body>
+</html>
+
